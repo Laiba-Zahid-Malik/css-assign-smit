@@ -1,0 +1,36 @@
+/* 1. Type Selector */
+div {
+    color: blue;
+}
+/* 2. Class Selector */
+.bedroom {
+    background-color: lightblue;
+}
+/* 3. ID Selector */
+#kitchen {
+    color: orange;
+}
+
+/* 4. Child Selector */
+.house > div {
+    background-color: lightgray;
+}
+/* 5. Adjacent Sibling Selector */
+.living-room + div {
+    background-color: green;
+}
+/* 6. General Sibling Selector */
+#kitchen ~ div {
+    background-color: lightpink;
+}
+
+/* extra styling for sizes */
+
+.house> div {
+    height: 200px;
+    width: 200px;
+    border:1px solid black;
+}
+.fa-house{
+color: green ;
+}
